@@ -2024,7 +2024,7 @@ bool wordBreak(string s, vector<string>& wordDict) {
 ### P2-2 二分与综合变式
 
 ```cpp
-//BM17 二分查找-I：区间 [l,r] 闭合，所有分支都排除 mid，避免死循环。
+// BM17 二分查找-I：区间 [l,r] 闭合，所有分支都排除 mid，避免死循环。
 // 复杂度：时间 O(log n)，额外空间 O(1)。
 int search(vector<int>& nums, int target) {
     // write code here
